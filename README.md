@@ -168,3 +168,4 @@ My goal is to become a strong software engineer by building real-world systems, 
   <p>⚡ Always learning. Always building.</p>
   <p><sub>📍 India | 🚀 ECE & AI/ML Student | Software Engineer</sub></p>
 </div>
+.
