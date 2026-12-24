@@ -160,7 +160,6 @@ My goal is to become a strong software engineer by building real-world systems, 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Jeet161/Jeet161/output/github-contribution-grid-snake-green.svg" width="90%" alt="Contribution Snake" />
 </p>
-
 ---
 
 <div align="center">
